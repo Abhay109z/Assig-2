@@ -1,0 +1,6 @@
+{
+  "name": "Harvey Local — Multi-Product AI Sales Agent",
+  "description": "Local-first, zero-LLM-cost multi-product B2B sales agent powered by Ollama, SQLite, local embeddings, and hardware-aware model routing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}

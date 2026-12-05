@@ -153,7 +153,7 @@ export async function probeOllama(): Promise<OllamaProbeResult> {
 }
 
 export class OllamaUnavailableError extends Error {
-  public readonly host: string;
+  host: string;
   constructor(message: string, host: string) {
     super(message);
     this.name = 'OllamaUnavailableError';
